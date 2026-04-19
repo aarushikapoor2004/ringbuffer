@@ -24,7 +24,7 @@ This will retrieve the library.
 Import RingBuffer into your Go code:
 
 ```go
-import "github.com/devvarunbhardwaj/ringbuffer"
+import "github.com/aarushikapoor2004/ringbuffer
 ```
 
 Then construct a new RingBuffer, and use various methods to interact with it:
