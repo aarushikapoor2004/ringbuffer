@@ -14,7 +14,7 @@ RingBuffer is a Go package providing a simple, efficient, and data-agnostic impl
 To start using RingBuffer, install Go and run `go get`:
 
 ```sh
-$ go get -u github.com/devvarunbhardwaj/ringbuffer
+$ go get -u github.com/aarushikapoor2004/ringbuffer
 ```
 
 This will retrieve the library.
